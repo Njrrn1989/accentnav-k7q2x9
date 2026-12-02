@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en-GB"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#2b2320">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg">
+<link rel="apple-touch-icon" href="icon.svg">
+<title>Accent Nav</title>
+<link rel="stylesheet" href="maplibre-gl.css">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<div id="map"></div>
+<div id="top">
+  <form id="search"><input id="q" placeholder="Where to? e.g. Liverpool, Cardiff, Edinburgh" autocomplete="off"><button>Go</button></form>
+  <div id="msg"></div>
+</div>
+<div id="panel">
+  <div id="zone"><span id="chip"></span><b id="zname">Accent: waiting for position</b></div>
+  <div id="instr">Search a destination to plan a route.</div>
+  <div id="btns">
+    <button id="start" disabled>Start (GPS)</button>
+    <button id="demo" disabled>Demo drive</button>
+    <button id="stop" disabled>Stop</button>
+  </div>
+  <div id="opts"><label>Demo speed <select id="spd"><option value="30" selected>x30</option><option value="60">x60</option><option value="120">x120</option></select></label>
+  <label><input type="checkbox" id="mute"> Mute</label></div>
+  <div id="log"></div>
+</div>
+<script src="maplibre-gl.js"></script>
+<script src="app.js"></script>
+</body></html>
