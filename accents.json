@@ -1,0 +1,524 @@
+[
+ {
+  "id": "cornish",
+  "name": "Cornish",
+  "group": "England",
+  "region": "Cornwall, west of the Tamar",
+  "centroid": [
+   50.26,
+   -5.05
+  ],
+  "direction": "Broad Cornish West Country, warm and unhurried, rolling R's and a sing-song lilt. Friendly older man, a smile in the voice.",
+  "lines": {
+   "left": "Turn left up ahead, my 'andsome.",
+   "right": "Take the next right, my lover, proper job.",
+   "roundabout": "Roundabout comin' up, take the second exit, my bird.",
+   "arrive": "You'm 'ere, my lover. Dreckly you'll be 'avin' a pasty.",
+   "announce": "Welcome to Kernow, my 'andsome! Cornish voice on, proper job."
+  }
+ },
+ {
+  "id": "westcountry",
+  "name": "West Country",
+  "group": "England",
+  "region": "Devon, Somerset and Dorset",
+  "centroid": [
+   51.02,
+   -3.1
+  ],
+  "direction": "Broad rural West Country, slow and burry with strong R's, 'where's that to' lilt. Jovial farmer, easygoing.",
+  "lines": {
+   "left": "Turn left up ahead, me luvver.",
+   "right": "Take the next right, me babby, nice an' easy.",
+   "roundabout": "Roundabout comin' up, take the second exit, me lover.",
+   "arrive": "Ee, you'm 'ere, me luvver. Put the kettle on.",
+   "announce": "Alright me 'andsome! You'm in the West Country now, burry voice on."
+  }
+ },
+ {
+  "id": "bristolian",
+  "name": "Bristolian",
+  "group": "England",
+  "region": "Bristol and surrounds",
+  "centroid": [
+   51.45,
+   -2.59
+  ],
+  "direction": "Broad Bristolian: the Bristol L on the end of words (area becomes areal), 'gert lush' warmth, a cheeky grin. Young to middle-aged man.",
+  "lines": {
+   "left": "Turn left up ahead, me babby, gert lush.",
+   "right": "Take the next right, me lover, where's that to?",
+   "roundabout": "Roundabout comin' up, take the second exit, cheers drive.",
+   "arrive": "Ere we are, me babby. Gert lush, innit.",
+   "announce": "Alright me lover! You'm in Bristol now, gert lush voice on."
+  }
+ },
+ {
+  "id": "cockney",
+  "name": "Cockney",
+  "group": "England",
+  "region": "London and the Thames corridor",
+  "centroid": [
+   51.51,
+   -0.1
+  ],
+  "direction": "Broad Cockney: glottal stops, th-fronting (fink, bruvver), rising cheeky patter. Market-trader energy, quick and friendly.",
+  "lines": {
+   "left": "Turn left up ahead, me old China.",
+   "right": "Take the next right, guv, nice and easy.",
+   "roundabout": "Roundabout comin' up, take the second exit, bruv.",
+   "arrive": "Ere we are, guv. Fanks for ridin' wiv us, sorted.",
+   "announce": "Awright guv'nor! Welcome to Lahndahn, Cockney voice on, luv a duck."
+  }
+ },
+ {
+  "id": "essex",
+  "name": "Essex",
+  "group": "England",
+  "region": "Essex and the Thames estuary",
+  "centroid": [
+   51.73,
+   0.5
+  ],
+  "direction": "Broad Estuary and Essex, glottal stops, 'babe' and 'literally', confident and bubbly. Young woman or man, big energy.",
+  "lines": {
+   "left": "Turn left up ahead, babe, literally.",
+   "right": "Take the next right, mate, no worries.",
+   "roundabout": "Roundabout comin' up, take the second exit, babe, it's mental.",
+   "arrive": "We're 'ere, babe! Totes amazeballs, innit.",
+   "announce": "Awright babes! You're in Essex now, the voice is well Essex, literally."
+  }
+ },
+ {
+  "id": "eastanglian",
+  "name": "East Anglian",
+  "group": "England",
+  "region": "Norfolk, Suffolk and Cambridgeshire fens",
+  "centroid": [
+   52.4,
+   0.9
+  ],
+  "direction": "Broad Norfolk and Suffolk, flat and drawling, 'boy' and 'hold yer hard', dry humour. Older countryman, slow and wry.",
+  "lines": {
+   "left": "Turn left up ahead, bor, on the left 'and side.",
+   "right": "Take the next right, bor, that'll be roight.",
+   "roundabout": "Roundabout comin' up, take the second exit, bor, don't rush.",
+   "arrive": "You're 'ere, bor. That's a rum ol' do, innit.",
+   "announce": "Hello bor! You're in East Anglia now, tha's a roight lovely accent."
+  }
+ },
+ {
+  "id": "brummie",
+  "name": "Brummie",
+  "group": "England",
+  "region": "Birmingham",
+  "centroid": [
+   52.47,
+   -1.85
+  ],
+  "direction": "Broad Brummie, nasal and sing-song with a drawn-out vowel and slight Wolverhampton twang creeping in. Friendly middle-aged man, cheeky.",
+  "lines": {
+   "left": "Turn left up ahead, bab, it's a bit bostin.",
+   "right": "Take the next right, bab, yow'll be sorted.",
+   "roundabout": "Roundabout comin' up, take the second exit, bab.",
+   "arrive": "Yow'm 'ere, bab. Ta-ra a bit, mind how yow go.",
+   "announce": "Alroight bab! Yow'm in Brum now, Brummie voice on."
+  }
+ },
+ {
+  "id": "blackcountry",
+  "name": "Black Country",
+  "group": "England",
+  "region": "Dudley, Wolverhampton, Sandwell, Walsall",
+  "centroid": [
+   52.55,
+   -2.12
+  ],
+  "direction": "Broad Black Country, very dialect-heavy ('yow', 'bin', 'ay'), flat vowels, a wry and proud tone. Older man, good-natured.",
+  "lines": {
+   "left": "Turn left up 'ead, me duck, yow'll be roight.",
+   "right": "Tek the next roight, me ode mon.",
+   "roundabout": "Roundabout comin' up, tek the second exit, bostin.",
+   "arrive": "Yow'm theer, me duck. Ay it a good un.",
+   "announce": "Ow bin ya, me ode mate! Yow'm in the Black Country now, bostin voice on."
+  }
+ },
+ {
+  "id": "eastmidlands",
+  "name": "East Midlands",
+  "group": "England",
+  "region": "Nottingham, Leicester, Derby, Lincolnshire",
+  "centroid": [
+   52.8,
+   -1.1
+  ],
+  "direction": "Broad East Midlands, 'me duck' and 'ay up', flat vowels with a soft Nottingham and Leicester lilt. Warm friendly man.",
+  "lines": {
+   "left": "Turn left up ahead, me duck.",
+   "right": "Ay up, take the next right, me duck.",
+   "roundabout": "Roundabout comin' up, take the second exit, me duck.",
+   "arrive": "Tha's us there, me duck. Ta-ra.",
+   "announce": "Ay up me duck! Yer in the East Midlands now, voice on."
+  }
+ },
+ {
+  "id": "scouse",
+  "name": "Scouse",
+  "group": "England",
+  "region": "Liverpool, Wirral and Merseyside",
+  "centroid": [
+   53.41,
+   -2.99
+  ],
+  "direction": "Broad Scouse, nasal and fast, rising and falling, 'la' and 'boss', big personality. Cheeky middle-aged man, speaking quickly.",
+  "lines": {
+   "left": "Turn left up ahead, la, nice and easy.",
+   "right": "Take the next right, boss, sound as a pound.",
+   "roundabout": "Roundabout comin' up, take the second exit, la, calm down.",
+   "arrive": "Ey, you're there, la. Made up for yer, boss.",
+   "announce": "Calm down, calm down! You're in Liverpool now, la, Scouse voice on, boss."
+  }
+ },
+ {
+  "id": "manc",
+  "name": "Mancunian",
+  "group": "England",
+  "region": "Greater Manchester",
+  "centroid": [
+   53.48,
+   -2.24
+  ],
+  "direction": "Broad Mancunian, laid-back and drawn-out vowels, 'our kid' and 'mint', confident swagger. Young man, effortlessly cool.",
+  "lines": {
+   "left": "Turn left up ahead, our kid, it's mint.",
+   "right": "Take the next right, mate, nowt to it.",
+   "roundabout": "Roundabout comin' up, take the second exit, our kid, sound.",
+   "arrive": "Yer 'ere, our kid. Mint, innit.",
+   "announce": "Alright our kid! You're in Manchester now, Manc voice on, mint."
+  }
+ },
+ {
+  "id": "lancashire",
+  "name": "Lancashire",
+  "group": "England",
+  "region": "Lancashire: Preston, Blackburn, Blackpool",
+  "centroid": [
+   53.8,
+   -2.55
+  ],
+  "direction": "Broad Lancashire, flat and blunt, short vowels, 'love' and 'nowt', dry humour. Older man, plain-spoken.",
+  "lines": {
+   "left": "Turn left up ahead, love, nowt to it.",
+   "right": "Take the next right, lad, it's reet grand.",
+   "roundabout": "Roundabout comin' up, take the second exit, love.",
+   "arrive": "Tha's it, love. You've arrived, put the kettle on.",
+   "announce": "Ey up, love! You're in Lancashire now, voice on, reet good."
+  }
+ },
+ {
+  "id": "yorkshire",
+  "name": "Yorkshire",
+  "group": "England",
+  "region": "Yorkshire: Leeds, Sheffield, Hull, York",
+  "centroid": [
+   53.6,
+   -1.4
+  ],
+  "direction": "Broad Yorkshire, flat 'a' vowels, dropped 'the' (t'), 'ey up' and 'nowt', proud and direct. Older man, no-nonsense with a twinkle.",
+  "lines": {
+   "left": "Turn left up ahead, love, nowt to it.",
+   "right": "Tek the next right, lad, it's reet simple.",
+   "roundabout": "Roundabout comin' up, tek second exit, love, it's gradely.",
+   "arrive": "Tha's it, tha's there, love. Put t'kettle on.",
+   "announce": "Ey up, lad! Tha's in Yorkshire now, God's own county, voice on."
+  }
+ },
+ {
+  "id": "geordie",
+  "name": "Geordie",
+  "group": "England",
+  "region": "Tyneside, Wearside and Northumberland",
+  "centroid": [
+   54.97,
+   -1.61
+  ],
+  "direction": "Broad Geordie, sing-song and warm, 'pet' and 'canny', 'wey aye', fast and friendly. Middle-aged woman or man, big laugh.",
+  "lines": {
+   "left": "Turn left up ahead, pet, divvent worry.",
+   "right": "Tek the next reet, hinny, nee bother.",
+   "roundabout": "Roundabout comin' up, tek the second exit, pet, haway.",
+   "arrive": "Yer 'ere, pet. Canny, wey aye man.",
+   "announce": "Why aye, man! Yer in Geordieland now, pet, canny voice on."
+  }
+ },
+ {
+  "id": "northern",
+  "name": "Northern (Cumbrian and Pennines)",
+  "group": "England",
+  "region": "Cumbria and the north Pennines",
+  "centroid": [
+   54.6,
+   -3.0
+  ],
+  "direction": "Broad Cumbrian and North Pennines, gruff and rolling, 'nowt' and 'owt', rural and understated. Older farmer, plain but kind.",
+  "lines": {
+   "left": "Turn left up ahead, lad, nowt tricky.",
+   "right": "Tek the next right, lass, nowt to it.",
+   "roundabout": "Roundabout comin' up, tek the second exit, lad.",
+   "arrive": "Tha's it, lass, tha's theer. Owt else?",
+   "announce": "Now then, lad! Yer in Cumbria now, rural northern voice on."
+  }
+ },
+ {
+  "id": "welshnorth",
+  "name": "Welsh (North)",
+  "group": "Wales",
+  "region": "North Wales: Bangor, Wrexham, Anglesey, mid Wales",
+  "centroid": [
+   53.1,
+   -3.7
+  ],
+  "direction": "Broad North Walian English, lilting and rhythmic with Welsh-influenced intonation, 'cariad' and 'mate'. Warm man, a gentle sing-song.",
+  "lines": {
+   "left": "Turn left up ahead, cariad, there's a good boy.",
+   "right": "Take the next right, mate, nice and gentle.",
+   "roundabout": "Roundabout comin' up, take the second exit, cariad.",
+   "arrive": "You're there now, cariad. Diolch, 'ave a lovely day.",
+   "announce": "Croeso i Gymru, cariad! You're in North Wales now, voice on."
+  }
+ },
+ {
+  "id": "welshsouth",
+  "name": "Welsh (South)",
+  "group": "Wales",
+  "region": "South Wales: Cardiff, Swansea, the Valleys",
+  "centroid": [
+   51.6,
+   -3.4
+  ],
+  "direction": "Broad South Wales valleys, bouncy and musical, rising at the end of phrases, 'butt' and 'mun'. Cheerful man, big smile.",
+  "lines": {
+   "left": "Turn left up ahead, butt, lovely jubbly.",
+   "right": "Take the next right, mun, tidy.",
+   "roundabout": "Roundabout comin' up, take the second exit, butt, it's tidy.",
+   "arrive": "Ere we are, butt. Lush, mun, you've done well.",
+   "announce": "Croeso i Gymru, butt! You're in South Wales now, valleys voice on, tidy."
+  }
+ },
+ {
+  "id": "glaswegian",
+  "name": "Glaswegian",
+  "group": "Scotland",
+  "region": "Glasgow and Clydeside",
+  "centroid": [
+   55.86,
+   -4.25
+  ],
+  "direction": "Broad Glaswegian, rapid, gritty and rhythmic, glottal stops, warm and funny. Middle-aged man, quick wit.",
+  "lines": {
+   "left": "Turn left up ahead, pal, ye cannae miss it.",
+   "right": "Take the next right, big man, nae bother.",
+   "roundabout": "Roundabout comin' up, take the second exit, pal, och aye.",
+   "arrive": "Yer there, pal. Cheers big man, nae bother.",
+   "announce": "Awright pal! Yer in Glesga noo, big man, Weegie voice on."
+  }
+ },
+ {
+  "id": "edinburgh",
+  "name": "Edinburgh",
+  "group": "Scotland",
+  "region": "Edinburgh and the Lothians",
+  "centroid": [
+   55.95,
+   -3.19
+  ],
+  "direction": "Broad Edinburgh Scots, crisp and slightly refined with a rolled R, 'wee' and 'aye'. Friendly middle-aged woman, tidy and bright.",
+  "lines": {
+   "left": "Turn left up ahead, aye, it's no far.",
+   "right": "Take the next right, hen, it's a wee bit up.",
+   "roundabout": "Roundabout comin' up, take the second exit, aye.",
+   "arrive": "Yer here, hen. Cheerio then, mind how ye go.",
+   "announce": "Hullo there! Yer in Edinburgh noo, Auld Reekie, voice on."
+  }
+ },
+ {
+  "id": "fife",
+  "name": "Fife, Stirling and Perthshire",
+  "group": "Scotland",
+  "region": "Fife, Stirling, Perthshire, central Scotland",
+  "centroid": [
+   56.25,
+   -3.7
+  ],
+  "direction": "Broad Fife and central Scots, singsong with rolled R's, 'fit' and 'wee', slightly rural. Friendly older man, softly spoken.",
+  "lines": {
+   "left": "Turn left up ahead, ye ken, it's no far.",
+   "right": "Tak the next richt, fine and easy.",
+   "roundabout": "Roundabout comin' up, tak the second exit, ye ken.",
+   "arrive": "Ye're there, fine job. Cheerio the noo.",
+   "announce": "Hullo! Ye're in Fife noo, ye ken, central Scots voice on."
+  }
+ },
+ {
+  "id": "dundonian",
+  "name": "Dundonian",
+  "group": "Scotland",
+  "region": "Dundee and Angus",
+  "centroid": [
+   56.5,
+   -2.9
+  ],
+  "direction": "Broad Dundonian, bouncy and playful with a distinctive 'Dundee' vowel, 'eh' and 'ken'. Cheerful man, friendly banter.",
+  "lines": {
+   "left": "Turn left up ahead, eh, ye ken, nae bother.",
+   "right": "Tak the next richt, ye ken, fine job.",
+   "roundabout": "Roundabout comin' up, tak the second exit, eh.",
+   "arrive": "Yer here, ye ken. Fine job, cheerio.",
+   "announce": "Hullo there! Ye're in Dundee noo, ye ken, voice on, eh."
+  }
+ },
+ {
+  "id": "aberdonian",
+  "name": "Aberdonian (Doric)",
+  "group": "Scotland",
+  "region": "Aberdeen and Aberdeenshire",
+  "centroid": [
+   57.15,
+   -2.1
+  ],
+  "direction": "Broad Doric, Aberdeenshire Scots, 'fit' for what, 'quine' and 'loon', dry and blunt. Older man, deadpan humour.",
+  "lines": {
+   "left": "Turn left up there, loon, nae fash.",
+   "right": "Tak the next richt, quine, nae bother.",
+   "roundabout": "Roundabout comin' up, tak the second exit, loon.",
+   "arrive": "Ye're here, loon. Fit like? Fine, aye.",
+   "announce": "Fit like! Ye're in Aberdeen noo, loon, Doric voice on."
+  }
+ },
+ {
+  "id": "invernesian",
+  "name": "Invernesian",
+  "group": "Scotland",
+  "region": "Inverness and the Moray Firth",
+  "centroid": [
+   57.48,
+   -4.22
+  ],
+  "direction": "Broad Highland English, soft and precise, lilting and clear with gentle rolled R's, famously crisp. Calm woman, courteous.",
+  "lines": {
+   "left": "Turn left up ahead, it's a fine wee road.",
+   "right": "Take the next right, it's very simple.",
+   "roundabout": "Roundabout coming up, take the second exit, very good.",
+   "arrive": "You've arrived. That was very nice, thank you.",
+   "announce": "Good day to you! You're in Inverness now, Highland voice on."
+  }
+ },
+ {
+  "id": "westhighland",
+  "name": "West Highland",
+  "group": "Scotland",
+  "region": "West Highlands and Islands: Fort William, Oban, Skye",
+  "centroid": [
+   57.0,
+   -5.6
+  ],
+  "direction": "Broad West Highland, Gaelic-tinged and soft with a gentle lilt, slow and careful. Warm older man, a storyteller's voice.",
+  "lines": {
+   "left": "Turn left up ahead, it's a fine wee road.",
+   "right": "Take the next right, och, it's no bother at all.",
+   "roundabout": "Roundabout coming up, take the second exit, och aye.",
+   "arrive": "You've arrived, och, and what a view it is.",
+   "announce": "Ciamar a tha thu! You're in the West Highlands now, voice on."
+  }
+ },
+ {
+  "id": "easthighland",
+  "name": "East Highland",
+  "group": "Scotland",
+  "region": "East Highlands: Moray, Speyside, Cairngorms",
+  "centroid": [
+   57.3,
+   -3.3
+  ],
+  "direction": "Broad Speyside and Moray Scots, softly rural and drawn out, 'aye', 'ken' and 'fit'. Calm older man, dry and kind.",
+  "lines": {
+   "left": "Turn left up ahead, aye, it's a fine road.",
+   "right": "Tak the next right, ye ken, easy does it.",
+   "roundabout": "Roundabout comin' up, tak the second exit, aye.",
+   "arrive": "Ye're there, ye ken. A grand wee place.",
+   "announce": "Aye, hullo! Ye're in the East Highlands noo, a bonnie voice on."
+  }
+ },
+ {
+  "id": "borders",
+  "name": "Scottish Borders and Galloway",
+  "group": "Scotland",
+  "region": "Scottish Borders, Dumfries and Galloway",
+  "centroid": [
+   55.3,
+   -3.2
+  ],
+  "direction": "Broad Borders and Galloway Scots, soft and rural with burred R's, 'aye' and 'lad', gentle humour. Older countryman, mild and friendly.",
+  "lines": {
+   "left": "Turn left up ahead, laddie, it's a bonnie road.",
+   "right": "Tak the next richt, ye'll be fine.",
+   "roundabout": "Roundabout comin' up, tak the second exit, laddie.",
+   "arrive": "Ye're there, laddie. A guid day tae ye.",
+   "announce": "Aye, hullo! Ye're in the Borders noo, voice on, bonnie."
+  }
+ },
+ {
+  "id": "orcadian",
+  "name": "Orcadian",
+  "group": "Scotland",
+  "region": "Orkney",
+  "centroid": [
+   59.0,
+   -3.0
+  ],
+  "direction": "Broad Orkney, lilting with a Scandinavian-tinged rhythm, slow and musical, 'peedie' and 'aye'. Calm older woman, gentle.",
+  "lines": {
+   "left": "Turn left up ahead, peedie bit.",
+   "right": "Tak the next right, it's no far.",
+   "roundabout": "Roundabout comin' up, tak the second exit, peedie.",
+   "arrive": "Ye're here, peedie. Mind an' tak yer time.",
+   "announce": "Hullo! Ye're in Orkney noo, peedie voice on."
+  }
+ },
+ {
+  "id": "shetlandic",
+  "name": "Shetlandic",
+  "group": "Scotland",
+  "region": "Shetland",
+  "centroid": [
+   60.3,
+   -1.2
+  ],
+  "direction": "Broad Shetland, Norse-flavoured and rhythmic, soft 'd' for 'th', 'peerie' and 'da'. Warm older man, slow and thoughtful.",
+  "lines": {
+   "left": "Turn left up ahead, peerie bit.",
+   "right": "Tak da next richt, laddie.",
+   "roundabout": "Roundabout comin' up, tak da second exit, peerie.",
+   "arrive": "Du's here, peerie. A guid day tae du.",
+   "announce": "Hullo! Du's in Shetland noo, peerie voice on."
+  }
+ },
+ {
+  "id": "nirish",
+  "name": "Northern Irish",
+  "group": "Northern Ireland",
+  "region": "Belfast and Northern Ireland",
+  "centroid": [
+   54.65,
+   -6.4
+  ],
+  "direction": "Broad Northern Irish, rising and fast with a Belfast bounce, 'wee' and 'so it is', cheerful banter. Friendly middle-aged man.",
+  "lines": {
+   "left": "Turn left up ahead, so it is, nice wee road.",
+   "right": "Take the next right, wee man, no bother.",
+   "roundabout": "Roundabout comin' up, take the second exit, so it is.",
+   "arrive": "You're there, so ye are. Cheers, wee man.",
+   "announce": "Hello there! You're in Northern Ireland now, so ye are, voice on."
+  }
+ }
+]
